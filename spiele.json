@@ -27,6 +27,13 @@
       "emoji": "🕶️🗺️",
       "beschreibung": "Partyspiel für ein Handy: Alle kennen den Ort und ihre Rolle, nur der Spion nicht. Fragt euch aus, bevor er den Ort errät.",
       "mehrspieler": true
+    },
+    {
+      "id": "wer-bin-ich",
+      "name": "Wer bin ich?",
+      "emoji": "🤔🟨",
+      "beschreibung": "Stirnraten für ein Handy: Jeder bekommt eine geheime Figur. Tipp auf dein Gesicht, sieh die Figuren der anderen und rate deine eigene.",
+      "mehrspieler": true
     }
   ]
 }
