@@ -50,6 +50,7 @@ pistenkamm/                       ski slope grooming game (see pistenkamm/AGENTS
 imposter/                         pass-and-play word party game (one phone)
 spion/                            pass-and-play location party game (one phone)
 wer-bin-ich/                      pass-and-play forehead guessing game (one phone)
+lueckenhaft/                      pass-and-play fill-in-the-blank party game (one phone, see lueckenhaft/cards.js)
 tools/check.js                    file and browser checks for every game (also runs in CI)
 tools/bump-version.js             raises the cache version of one game
 .github/workflows/pages.yml       check, then deploy to GitHub Pages

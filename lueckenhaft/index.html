@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Lückenhaft</title>
+  <meta name="theme-color" content="#0e0e10">
+  <meta name="color-scheme" content="dark light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Lückenhaft">
+  <!-- ?v=N must match CACHE in sw.js. Change both with: node tools/bump-version.js lueckenhaft -->
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main>
+<a class="zurueck" href="../">← Alle Spiele</a>
+<header><h1>Lücken<span>haft</span></h1><button id="rulesBtn" class="ghost">Regeln</button></header>
+<div id="app"></div>
+<dialog id="rules">
+ <h2>So geht's</h2>
+ <ol>
+  <li>Jeder hat 7 geheime Antwortkarten.</li>
+  <li>Jede Runde ist jemand anderes Richter. Der Richter liest die schwarze Karte laut vor.</li>
+  <li>Die anderen bekommen nacheinander das Handy und wählen ihre lustigste Antwort. Bei „Wähle 2“ zählt die Reihenfolge.</li>
+  <li>Dann bekommt der Richter das Handy. Er liest alle Antworten vor, ohne Namen, und wählt die beste.</li>
+  <li>Die beste Antwort bringt einen Punkt. Wer zuerst die Punkte zum Sieg hat, gewinnt.</li>
+  <li>Das Paket 💀 Verflucht ist schwarzer Humor. Nur für starke Nerven.</li>
+ </ol>
+ <button class="main" id="closeRules">Verstanden</button>
+</dialog>
+</main>
+<script src="cards.js?v=1"></script>
+<script src="game.js?v=1"></script>
+</body>
+</html>

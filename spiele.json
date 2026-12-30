@@ -34,6 +34,13 @@
       "emoji": "🤔🟨",
       "beschreibung": "Stirnraten für ein Handy: Jeder bekommt eine geheime Figur. Tipp auf dein Gesicht, sieh die Figuren der anderen und rate deine eigene.",
       "mehrspieler": true
+    },
+    {
+      "id": "lueckenhaft",
+      "name": "Lückenhaft",
+      "emoji": "🃏💀",
+      "beschreibung": "Partyspiel mit schwarzem Humor für ein Handy: Fülle die Lücke mit der fiesesten Antwortkarte. Der Richter wählt die beste. Mit verfluchtem Kartenpaket.",
+      "mehrspieler": true
     }
   ]
 }

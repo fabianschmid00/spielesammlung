@@ -11,6 +11,7 @@ Kleine Browserspiele für die Lerngruppe. Kein Login, kein Server, kein Build-Sc
 | 🕵️🔴 Imposter | [`imposter/`](imposter/) | Partyspiel: Alle kennen das Wort, nur der Imposter nicht. |
 | 🕶️🗺️ Spion | [`spion/`](spion/) | Partyspiel: Alle kennen den Ort, nur der Spion nicht. |
 | 🤔🟨 Wer bin ich? | [`wer-bin-ich/`](wer-bin-ich/) | Partyspiel: Stirnraten, jeder sieht nur die Figuren der anderen. |
+| 🃏💀 Lückenhaft | [`lueckenhaft/`](lueckenhaft/) | Partyspiel: Lücken füllen mit schwarzem Humor, ein Richter wählt die beste Antwort. |
 
 Jedes Spiel lässt sich einzeln zum Home-Bildschirm hinzufügen (Android und iPhone).
 Jedes Spiel speichert nur im eigenen Browser.
